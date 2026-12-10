@@ -1,1 +1,0 @@
-import{et as e,tt as t}from"./index-BLFQQlP4.js";var n=t(e(),1);function r(e=1e3){let[t,r]=(0,n.useState)(()=>Date.now());return(0,n.useEffect)(()=>{let t=setInterval(()=>r(Date.now()),e);return()=>clearInterval(t)},[e]),t}export{r as t};
